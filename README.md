@@ -1,5 +1,15 @@
 <div dir="rtl">
 
+> **انتقلت صفحة HamzaOS إلى الصفحة الرسمية الجديدة:** **https://github.com/HamzaOS-Official/HamzaOS**
+> الإصدارات الجديدة تُنشر هناك فقط. تبقى الإصدارات القديمة في هذه الصفحة للأرشيف.
+
+</div>
+
+> **HamzaOS has moved to its official page:** **https://github.com/HamzaOS-Official/HamzaOS**
+> New releases are published there only. Old releases stay here as an archive.
+
+<div dir="rtl">
+
 # نظام التشغيل HamzaOS
 
 **© 2026 حمزه جبار حسين الباجلان (Hamza Jabbar Hussein Al-Bajlan). جميع الحقوق محفوظة.**
